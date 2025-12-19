@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "123509103825",
+    "project_id": "orangebiotech-app",
+    "storage_bucket": "orangebiotech-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123509103825:android:de4757de1ef7e8fa2279f0",
+        "android_client_info": {
+          "package_name": "com.orangebiotechapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBofO_jggg5j6XnQNDMVMu0Jmo1ikdxv5M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
